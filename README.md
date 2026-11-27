@@ -10,10 +10,6 @@ Transformo dados em decisões. Trabalho com suporte em TI, o que me dá uma vis�
 ☁️ Estudando fundamentos de nuvem (AWS / Azure)
 🛠️ Ferramentas
 
-
-📌 Projetos em destaque
-Nome do projeto 1: uma linha sobre o que ele resolve.
-Nome do projeto 2: uma linha sobre o que ele resolve.
 📫 Contato
 LinkedIn: Wallace Penacchio
 E-mail: walgabrinacchio@gmail.com
