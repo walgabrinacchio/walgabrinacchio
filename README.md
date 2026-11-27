@@ -20,5 +20,5 @@ Transformo dados em decisões. Trabalho com suporte em TI, o que me dá uma vis�
 
 ## 📫 Contato
 
-- LinkedIn: https://www.linkedin.com/in/wallace-penacchio-308a8a1b7/
+- LinkedIn: https://www.linkedin.com/in/wallace-penacchio/
 - E-mail: walgabrinacchio@gmail.com
