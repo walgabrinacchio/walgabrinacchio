@@ -1,16 +1,19 @@
-## Hi there 👋
+Olá, eu sou o Wallace 👋
+Formado em Ciência de Dados | Suporte em TI | Em transição para a área de dados
 
-<!--
-**walgabrinacchio/walgabrinacchio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transformo dados em decisões. Trabalho com suporte em TI, o que me dá uma visão prática de sistemas, infraestrutura e usuários, e estou construindo minha carreira em análise e engenharia de dados.
 
-Here are some ideas to get you started:
+🔭 Em que estou trabalhando agora
+📊 Projetos de análise de dados com bases abertas brasileiras
+🗄️ Aprofundando em SQL e Power BI
+🐍 Praticando Python (Pandas, Scikit-learn)
+☁️ Estudando fundamentos de nuvem (AWS / Azure)
+🛠️ Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+📌 Projetos em destaque
+Nome do projeto 1: uma linha sobre o que ele resolve.
+Nome do projeto 2: uma linha sobre o que ele resolve.
+📫 Contato
+LinkedIn: Wallace Penacchio
+E-mail: walgabrinacchio@gmail.com
